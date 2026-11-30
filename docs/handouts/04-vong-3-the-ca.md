@@ -12,6 +12,6 @@ Với mỗi thẻ, ghi: thiếu **một người, một quy tắc hay một bư�
 
 | Ca | Thiếu gì | Chuỗi đứt ở đâu | Bằng chứng trong thẻ |
 |---|---|---|---|
-| Tàu sao Hỏa | | | |
-| London Whale | | | |
-| Robodebt | | | |
+| Tàu sao Hỏa | Đồng thuận trong đơn vị của dữ liệu | Ở việc giao tiếp thống nhất đơn vị của dữ liệu | “Những người thấy trao đổi qua email; vấn đề không vào quy trình xử lý bất thường chính thức.” [Hồ sơ ca](../ho-so-ca/mars-climate-orbiter.md) |
+| London Whale | Một bước kiểm tra điều kiện phê duyệt trước khi đưa mô hình vào sử dụng. | Ở khâu chuyển từ phê duyệt có điều kiện sang sử dụng chính thức. | Mô hình mới được phê duyệt với điều kiện có cơ sở dữ liệu nạp tự động, nhưng đã được đưa vào dùng khi điều kiện đó chưa hoàn tất. [Hồ sơ ca](../ho-so-ca/london-whale.md) |
+| Robodebt | Thiếu sự kiểm chứng công thức đối với luật của tổ chức Chính phủ trước khi triển khai | Đứt ở bước quyết định chính thức, thẻ không ghi rõ ai đã thấy. | “Hệ thống tự động tính nợ trợ cấp bằng cách lấy trung bình thu nhập năm (income averaging) chia đều cho từng kỳ, trong khi luật tính theo thu nhập thực của từng kỳ.” [Hồ sơ ca](../ho-so-ca/robodebt.md) |
