@@ -4,6 +4,11 @@
 
 > Nêu một quyết định ở trường hoặc nơi bạn làm việc mà chưa có người chịu trách nhiệm rõ ràng, và nói ai nên giữ quyết định đó.
 
+**Câu trả lời**
+
+- **Quyết định** Chốt đường dẫn nộp báo cáo nhóm khi README của lab và trang hướng dẫn xuất bài ghi hai vị trí khác nhau. [README](../../README.md#nộp-bài) · [Trang lab](../lab/lab-ngay-1.html#s7)
+- **Người quyết** Giảng viên phụ trách lab nên chốt đường dẫn, vì chức danh này chịu trách nhiệm về yêu cầu nộp bài và có thể thống nhất hướng dẫn với tiêu chí chấm.
+
 | Điểm | Khi nào |
 |---|---|
 | 2 | Quyết định cụ thể, người giữ là một chức danh phía nghiệp vụ, có một câu lý do |
